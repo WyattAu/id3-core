@@ -1,0 +1,14 @@
+# id3-core
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [id3-core](https://docs.rs/id3-core): v?, 
+
+## Docs
+
+- [id3-core site](https://id3-core.wyattau.com/)
+- [Source](https://github.com/WyattAu/id3-core)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
