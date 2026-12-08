@@ -1,10 +1,10 @@
 # id3-core
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> ID3v1/ID3v2 audio tag reader and writer for Rust: CHAP/CTOC chapters, APIC art, no_std. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [id3-core](https://docs.rs/id3-core): v?, 
+- [id3-core](https://docs.rs/id3-core): v0.3.1, ID3v1/ID3v2 audio tag reader and writer for Rust: CHAP/CTOC chapters, APIC art, no_std
 
 ## Docs
 
